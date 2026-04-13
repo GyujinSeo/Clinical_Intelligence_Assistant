@@ -2,7 +2,7 @@
 
 **Master of Science in Applied Data Science Capstone Project**  
 **University of Chicago**  
-**Team:** Savita Moorthi, Yeochan Youn, Gyujin Seo, Aadya Nair
+**Team:** Gyujin Seo, Savita Moorthi, Yeochan Youn, Aadya Nair
 
 ---
 
@@ -356,7 +356,7 @@ This is an academic project for educational purposes.
 ## Contact
 
 For questions or collaboration opportunities, please reach out via GitHub issues or pull requests.
-Contact the team through - savitamoorthi@outlook.com
+Contact the team through - gseo1@uchicago.edu
 
 ---
 
